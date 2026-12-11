@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#9aa09a" stop-opacity="0.35"/>
+      <stop offset="0.55" stop-color="#262826"/>
+      <stop offset="1" stop-color="#0f0f0e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#fundo)"/>
+  <polygon points="0,1500 0,920 133,785 267,832 400,802 533,938 667,917 800,805 933,892 1067,832 1200,808 1200,1500" fill="#9aa09a" opacity="0.18"/>
+  <polygon points="0,1500 0,1095 133,1026 267,1047 400,1125 533,1074 667,1101 800,1007 933,1006 1067,998 1200,1042 1200,1500" fill="#9aa09a" opacity="0.33999999999999997"/>
+  <polygon points="0,1500 0,1267 133,1183 267,1254 400,1227 533,1236 667,1223 800,1122 933,1183 1067,1186 1200,1250 1200,1500" fill="#9aa09a" opacity="0.5"/>
+  <text x="96" y="300" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="336" fill="#f1efe8" fill-opacity="0.9">02</text>
+  <text x="102" y="384" font-family="Arial, sans-serif" font-size="41" letter-spacing="6" fill="#f1efe8" fill-opacity="0.75">FOTOGRAFIA DEMONSTRATIVA</text>
+</svg>

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "demo",
+  "demo": true,
+  "institution": "Centro Cultural de Cubatão",
+  "space": "Espaço Expositivo",
+  "room": "Sala 01",
+  "status": "Em cartaz",
+  "title": "Cubatão, entre a serra e o mar",
+  "titleLinesHome": ["Cubatão,", "entre a serra", "e o mar"],
+  "titleLinesHero": ["Cubatão, entre", "a serra e o mar"],
+  "subtitle": "Fotografias 1950–2020",
+  "period": "14 mar — 28 jun 2026",
+  "periodShort": "14.03 — 28.06.2026",
+  "curator": "Equipe de demonstração",
+  "homeImage": {
+    "src": "media/home.svg",
+    "alt": "Imagem demonstrativa da exposição"
+  },
+  "heroImage": {
+    "src": "media/heroi.svg",
+    "alt": "Imagem demonstrativa de abertura da exposição"
+  },
+  "synopsisLead": "Conteúdo demonstrativo: uma frase de abertura de cerca de vinte e cinco palavras apresenta a exposição ao visitante, em tom claro e sereno.",
+  "synopsisBody": [
+    "Este texto é demonstrativo e deve ser substituído pelo texto curatorial real. A sinopse reúne de sessenta a cento e vinte palavras, escritas em terceira pessoa, que situam o visitante no tema, no período e na seleção de obras da exposição.",
+    "Ela é exibida em duas colunas, abaixo da identificação, e sempre antes da galeria de fotografias. Para trocar o conteúdo, basta editar o arquivo public/content/exhibition.json, sem alterar o código do aplicativo."
+  ],
+  "photos": [
+    {
+      "src": "media/foto-01.svg",
+      "thumb": "media/foto-01-mini.svg",
+      "alt": "Fotografia demonstrativa 01",
+      "title": "Fotografia demonstrativa 01",
+      "year": "1950",
+      "text": "Texto demonstrativo. Esta legenda ocupa o espaço previsto para o texto explicativo da fotografia e mostra como o conteúdo se comporta ao ser trocado. O conteúdo real deve ser inserido pelo curador no arquivo de conteúdo.",
+      "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
+    },
+    {
+      "src": "media/foto-02.svg",
+      "thumb": "media/foto-02-mini.svg",
+      "alt": "Fotografia demonstrativa 02",
+      "title": "Fotografia demonstrativa 02",
+      "year": "1962",
+      "text": "Texto demonstrativo. O contexto histórico da imagem e o que ela retrata aparecem aqui, em terceira pessoa e em tom institucional. Cada fotografia tem o seu próprio texto, diferente da sinopse da exposição.",
+      "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
+    },
+    {
+      "src": "media/foto-03.svg",
+      "thumb": "media/foto-03-mini.svg",
+      "alt": "Fotografia demonstrativa 03",
+      "title": "Fotografia demonstrativa 03",
+      "year": "1975",
+      "text": "Texto demonstrativo. Quando a seleção muda, este bloco é remontado com uma suave transição, e o contador sobre a foto principal é atualizado ao mesmo tempo, mantendo a leitura serena.",
+      "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
+    },
+    {
+      "src": "media/foto-04.svg",
+      "thumb": "media/foto-04-mini.svg",
+      "alt": "Fotografia demonstrativa 04",
+      "title": "Fotografia demonstrativa 04",
+      "year": "1988",
+      "text": "Texto demonstrativo. A galeria aceita qualquer quantidade de fotografias; o trilho de miniaturas se ajusta ao espaço disponível, e o conteúdo da legenda acompanha a imagem escolhida pelo visitante.",
+      "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
+    },
+    {
+      "src": "media/foto-05.svg",
+      "thumb": "media/foto-05-mini.svg",
+      "alt": "Fotografia demonstrativa 05",
+      "title": "Fotografia demonstrativa 05",
+      "year": "2001",
+      "text": "Texto demonstrativo. Textos de trinta a sessenta palavras funcionam melhor: curtos o bastante para a leitura em pé diante do painel e longos o bastante para dar contexto à imagem exibida.",
+      "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
+    },
+    {
+      "src": "media/foto-06.svg",
+      "thumb": "media/foto-06-mini.svg",
+      "alt": "Fotografia demonstrativa 06",
+      "title": "Fotografia demonstrativa 06",
+      "year": "2020",
+      "text": "Texto demonstrativo. A última fotografia da sequência encerra a galeria; a legenda segue o mesmo padrão, com título, ano em destaque, texto explicativo e a linha de crédito logo abaixo.",
+      "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
+    }
+  ],
+  "sponsors": [
+    {
+      "label": "Realização",
+      "logos": [
+        {
+          "alt": "Logotipo demonstrativo de realização"
+        }
+      ]
+    },
+    {
+      "label": "Apoio",
+      "logos": [
+        {
+          "alt": "Logotipo demonstrativo de apoio 1"
+        },
+        {
+          "alt": "Logotipo demonstrativo de apoio 2"
+        }
+      ]
+    },
+    {
+      "label": "Patrocínio",
+      "logos": [
+        {
+          "alt": "Logotipo demonstrativo de patrocínio 1"
+        },
+        {
+          "alt": "Logotipo demonstrativo de patrocínio 2"
+        },
+        {
+          "alt": "Logotipo demonstrativo de patrocínio 3"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "idleSeconds": 90
+  }
+}

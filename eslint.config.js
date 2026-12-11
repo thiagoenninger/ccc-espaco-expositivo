@@ -8,7 +8,7 @@ export default [
   js.configs.recommended,
   reactHooks.configs.flat.recommended,
   {
-    files: ["**/*.{js,jsx}"],
+    files: ["**/*.{js,jsx,mjs}"],
     plugins: { "react-refresh": reactRefresh },
     languageOptions: {
       ecmaVersion: 2023,

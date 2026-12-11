@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#8f8b82" stop-opacity="0.35"/>
+      <stop offset="0.55" stop-color="#2b2a27"/>
+      <stop offset="1" stop-color="#0f0f0e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#fundo)"/>
+  <polygon points="0,1920 0,1126 120,1071 240,1236 360,1185 480,1013 600,1222 720,1169 840,1186 960,1119 1080,1190 1080,1920" fill="#8f8b82" opacity="0.18"/>
+  <polygon points="0,1920 0,1356 120,1229 240,1282 360,1252 480,1281 600,1175 720,1176 840,1310 960,1440 1080,1242 1080,1920" fill="#8f8b82" opacity="0.33999999999999997"/>
+  <polygon points="0,1920 0,1620 120,1575 240,1485 360,1401 480,1578 600,1631 720,1495 840,1483 960,1449 1080,1477 1080,1920" fill="#8f8b82" opacity="0.5"/>
+  <text x="86" y="384" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="302" fill="#f1efe8" fill-opacity="0.9">HOME</text>
+  <text x="92" y="460" font-family="Arial, sans-serif" font-size="37" letter-spacing="5" fill="#f1efe8" fill-opacity="0.75">IMAGEM DEMONSTRATIVA 1080×1920</text>
+</svg>

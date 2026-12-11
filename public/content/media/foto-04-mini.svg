@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#8f8b82" stop-opacity="0.35"/>
+      <stop offset="0.55" stop-color="#1b1b19"/>
+      <stop offset="1" stop-color="#0f0f0e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#fundo)"/>
+  <polygon points="0,500 0,284 44,303 89,307 133,260 178,321 222,310 267,319 311,270 356,275 400,281 400,500" fill="#8f8b82" opacity="0.18"/>
+  <polygon points="0,500 0,367 44,352 89,365 133,333 178,331 222,359 267,316 311,360 356,344 400,345 400,500" fill="#8f8b82" opacity="0.33999999999999997"/>
+  <polygon points="0,500 0,378 44,398 89,360 133,385 178,380 222,360 267,390 311,371 356,424 400,422 400,500" fill="#8f8b82" opacity="0.5"/>
+  <text x="32" y="100" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="112" fill="#f1efe8" fill-opacity="0.9">04</text>
+  <text x="34" y="128" font-family="Arial, sans-serif" font-size="14" letter-spacing="2" fill="#f1efe8" fill-opacity="0.75">DEMO</text>
+</svg>
