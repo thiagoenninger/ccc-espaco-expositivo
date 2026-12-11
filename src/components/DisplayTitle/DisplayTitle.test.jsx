@@ -23,6 +23,13 @@ describe("DisplayTitle", () => {
     ]);
   });
 
+  it("o texto lido pelas tecnologias assistivas mantém espaços entre as linhas", () => {
+    render(<DisplayTitle lines={["Cubatão,", "entre a serra", "e o mar"]} />);
+    expect(screen.getByRole("heading").textContent).toBe(
+      "Cubatão, entre a serra e o mar",
+    );
+  });
+
   it("aceita outros níveis e tamanhos", () => {
     render(
       <DisplayTitle as="h3" size="m">

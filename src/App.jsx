@@ -1,4 +1,7 @@
 import { lazy, Suspense } from "react";
+import { ExhibitionProvider } from "./data/ExhibitionProvider";
+import { useExhibition } from "./data/useExhibition";
+import { Home } from "./screens/Home/Home";
 import { Stage } from "./stage/Stage";
 
 const FolhaTokens = import.meta.env.DEV
@@ -13,7 +16,18 @@ function folhaDeDesenvolvimento() {
   return new URLSearchParams(window.location.search).get("dev");
 }
 
-export default function App() {
+function Palco() {
+  const { status, exhibition } = useExhibition();
+  return (
+    <Stage>
+      {status !== "loading" && (
+        <Home exhibition={exhibition} onEnter={() => {}} />
+      )}
+    </Stage>
+  );
+}
+
+export default function App({ repository }) {
   const dev = folhaDeDesenvolvimento();
   if (dev === "tokens" && FolhaTokens) {
     return (
@@ -30,10 +44,8 @@ export default function App() {
     );
   }
   return (
-    <Stage>
-      <main>
-        <h1>Espaço Expositivo — base</h1>
-      </main>
-    </Stage>
+    <ExhibitionProvider repository={repository}>
+      <Palco />
+    </ExhibitionProvider>
   );
 }
