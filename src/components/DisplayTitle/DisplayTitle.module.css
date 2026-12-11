@@ -1,0 +1,28 @@
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  letter-spacing: var(--tracking-display);
+  text-transform: uppercase;
+  text-wrap: balance;
+  color: var(--text-primary);
+}
+
+.xl {
+  font-size: var(--size-display-xl);
+  line-height: var(--leading-display);
+}
+
+.l {
+  font-size: var(--size-display-l);
+  line-height: 0.92;
+}
+
+.m {
+  font-size: var(--size-heading);
+  line-height: var(--leading-heading);
+}
+
+.linha {
+  display: block;
+}

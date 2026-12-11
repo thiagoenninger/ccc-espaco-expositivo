@@ -1,0 +1,18 @@
+.button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: var(--touch-min);
+  color: var(--text-primary);
+  transition: opacity var(--dur-press) var(--ease-out);
+}
+
+.button:active {
+  opacity: 0.5;
+}
+
+.seta {
+  font-family: var(--font-text);
+  font-size: var(--size-label);
+  line-height: 1;
+}

@@ -1,8 +1,11 @@
 import { lazy, Suspense } from "react";
-import { Stage } from "./stage";
+import { Stage } from "./stage/Stage";
 
 const FolhaTokens = import.meta.env.DEV
   ? lazy(() => import("./dev/FolhaTokens"))
+  : null;
+const FolhaComponentes = import.meta.env.DEV
+  ? lazy(() => import("./dev/FolhaComponentes"))
   : null;
 
 function folhaDeDesenvolvimento() {
@@ -16,6 +19,13 @@ export default function App() {
     return (
       <Suspense fallback={null}>
         <FolhaTokens />
+      </Suspense>
+    );
+  }
+  if (dev === "componentes" && FolhaComponentes) {
+    return (
+      <Suspense fallback={null}>
+        <FolhaComponentes />
       </Suspense>
     );
   }

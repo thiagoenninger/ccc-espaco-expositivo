@@ -1,0 +1,29 @@
+.eyebrow {
+  display: block;
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.m {
+  font-size: var(--size-label);
+}
+
+.s {
+  font-size: var(--size-label-s);
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.accent {
+  color: var(--text-accent);
+}
+
+.primary {
+  color: var(--text-primary);
+}

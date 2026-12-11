@@ -1,0 +1,23 @@
+.prompt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-28);
+  padding-top: var(--space-40);
+  border-top: var(--hairline) solid var(--border-on-media);
+}
+
+.dot {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--text-primary);
+  animation: global(ee-pulse) 2s var(--ease-in-out) infinite;
+}
+
+.label {
+  font-family: var(--font-text);
+  font-size: var(--size-meta);
+  font-weight: var(--weight-medium);
+  color: var(--text-primary);
+}

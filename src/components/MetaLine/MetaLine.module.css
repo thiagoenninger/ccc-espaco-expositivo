@@ -1,0 +1,22 @@
+.meta {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-caption);
+}
+
+.m {
+  font-size: var(--size-body);
+}
+
+.l {
+  font-size: var(--size-meta);
+}
+
+.tertiary {
+  color: var(--text-tertiary);
+}
+
+.secondary {
+  color: var(--text-secondary);
+}

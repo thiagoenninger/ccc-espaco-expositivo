@@ -1,0 +1,15 @@
+.logo {
+  width: auto;
+  object-fit: contain;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-slot);
+  font-family: var(--font-text);
+  font-size: 16px;
+  letter-spacing: var(--tracking-label);
+  color: var(--text-muted);
+}

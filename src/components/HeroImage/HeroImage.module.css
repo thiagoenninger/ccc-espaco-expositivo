@@ -1,0 +1,57 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface-media);
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+}
+
+.animate {
+  animation: global(ee-settle) var(--dur-hero) var(--ease-out) both;
+}
+
+.img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.scrimHero {
+  background: var(--scrim-hero);
+}
+
+.scrimFullscreen {
+  background: var(--scrim-fullscreen);
+}
+
+.header {
+  position: absolute;
+  top: var(--space-40);
+  left: 0;
+  right: 0;
+}
+
+.content {
+  position: absolute;
+  left: var(--margin-screen);
+  right: var(--margin-screen);
+  bottom: var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-28);
+}
+
+.contentFullscreen {
+  bottom: var(--space-96);
+}
