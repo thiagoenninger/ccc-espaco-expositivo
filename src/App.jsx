@@ -1,4 +1,5 @@
 import { lazy, Suspense } from "react";
+import { Stage } from "./stage";
 
 const FolhaTokens = import.meta.env.DEV
   ? lazy(() => import("./dev/FolhaTokens"))
@@ -19,8 +20,10 @@ export default function App() {
     );
   }
   return (
-    <main>
-      <h1>Espaço Expositivo — base</h1>
-    </main>
+    <Stage>
+      <main>
+        <h1>Espaço Expositivo — base</h1>
+      </main>
+    </Stage>
   );
 }
