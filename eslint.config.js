@@ -4,7 +4,7 @@ import reactRefresh from "eslint-plugin-react-refresh";
 import globals from "globals";
 
 export default [
-  { ignores: ["dist", "node_modules", "docs"] },
+  { ignores: ["dist", "node_modules", "docs", "vite-plugins/sw-template.js"] },
   js.configs.recommended,
   reactHooks.configs.flat.recommended,
   {

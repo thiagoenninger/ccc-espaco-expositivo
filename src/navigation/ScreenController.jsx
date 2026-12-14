@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { resolveIdleSeconds, useIdleReset } from "../hooks/useIdleReset";
+import { aplicarAtualizacaoPendente } from "../offline/registerSW";
 import { Details } from "../screens/Details/Details";
 import { Home } from "../screens/Home/Home";
 import styles from "./ScreenController.module.css";
 
 const SAIDA_MS = 400;
+const CHECAR_ATUALIZACAO_MS = 5 * 60 * 1000;
 
 export function ScreenController({ exhibition }) {
   const [tela, setTela] = useState("home");
@@ -22,6 +24,16 @@ export function ScreenController({ exhibition }) {
   }, []);
 
   useEffect(() => () => window.clearTimeout(timer.current), []);
+
+  useEffect(() => {
+    if (tela !== "home") return undefined;
+    aplicarAtualizacaoPendente();
+    const id = window.setInterval(
+      aplicarAtualizacaoPendente,
+      CHECAR_ATUALIZACAO_MS,
+    );
+    return () => window.clearInterval(id);
+  }, [tela]);
 
   useIdleReset({
     enabled: tela === "details" && !saindo,
