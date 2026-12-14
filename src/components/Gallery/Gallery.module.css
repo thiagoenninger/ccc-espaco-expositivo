@@ -1,0 +1,135 @@
+.gallery {
+  display: block;
+}
+
+.grid {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  gap: var(--space-6);
+  overflow: hidden;
+}
+
+/* ---------- Foto Principal ---------- */
+.stage {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--surface-media);
+  --scrim-counter: linear-gradient(
+    0deg,
+    rgba(15, 15, 14, 0.55) 0%,
+    rgba(15, 15, 14, 0) 100%
+  );
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.05);
+  transition:
+    opacity var(--dur-photo) var(--ease-in-out),
+    transform var(--dur-photo-scale) var(--ease-out);
+}
+
+.layerActive {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.counterScrim {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 420px;
+  background: var(--scrim-counter);
+  pointer-events: none;
+}
+
+.counter {
+  position: absolute;
+  left: var(--space-56);
+  bottom: var(--space-40);
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-16);
+  text-shadow: var(--shadow-on-media);
+  pointer-events: none;
+}
+
+.numero {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: var(--size-counter);
+  line-height: 0.85;
+  color: var(--text-primary);
+}
+
+.total {
+  font-family: var(--font-text);
+  font-size: 40px;
+  color: var(--text-secondary);
+}
+
+/* ---------- Trilho de Miniaturas ---------- */
+.rail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.thumb {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+  opacity: var(--opacity-inactive);
+  transition:
+    opacity var(--dur-thumb) var(--ease-in-out),
+    transform var(--dur-press) var(--ease-out);
+}
+
+.thumbActive {
+  opacity: 1;
+}
+
+.thumb:active {
+  transform: scale(0.96);
+}
+
+.thumbImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Barra na borda esquerda da miniatura ativa. */
+.thumb::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: var(--indicator-active);
+  opacity: 0;
+  transition: opacity var(--dur-indicator) var(--ease-in-out);
+  z-index: 1;
+}
+
+.thumbActive::before {
+  opacity: 1;
+}
+
+/* ---------- legenda ---------- */
+.caption {
+  margin-top: var(--space-72);
+}

@@ -1,11 +1,14 @@
+import { useMemo } from "react";
 import { DisplayTitle } from "../../components/DisplayTitle/DisplayTitle";
 import { Eyebrow } from "../../components/Eyebrow/Eyebrow";
+import { Gallery } from "../../components/Gallery/Gallery";
 import { HeroImage } from "../../components/HeroImage/HeroImage";
 import { KioskButton } from "../../components/KioskButton/KioskButton";
 import { MetaLine } from "../../components/MetaLine/MetaLine";
 import { ScreenHeader } from "../../components/ScreenHeader/ScreenHeader";
 import { Synopsis } from "../../components/Synopsis/Synopsis";
 import { mediaUrl } from "../../data/mediaUrl";
+import { useImagePreload } from "../../hooks/useImagePreload";
 import styles from "./Details.module.css";
 
 export function Details({ exhibition, onBack }) {
@@ -20,8 +23,23 @@ export function Details({ exhibition, onBack }) {
     heroImage,
     synopsisLead,
     synopsisBody,
+    photos,
   } = exhibition;
   const temSinopse = Boolean(synopsisLead) || synopsisBody.length > 0;
+
+  const fotos = useMemo(
+    () =>
+      photos.map((p) => ({
+        ...p,
+        src: mediaUrl(p.src),
+        thumb: mediaUrl(p.thumb),
+      })),
+    [photos],
+  );
+  useImagePreload([
+    mediaUrl(heroImage?.src),
+    ...fotos.flatMap((p) => [p.src, p.thumb]),
+  ]);
 
   return (
     <div className={styles.details}>
@@ -56,6 +74,12 @@ export function Details({ exhibition, onBack }) {
       {temSinopse && (
         <div className={styles.synopsis}>
           <Synopsis lead={synopsisLead} body={synopsisBody} />
+        </div>
+      )}
+
+      {fotos.length > 0 && (
+        <div className={styles.gallery}>
+          <Gallery photos={fotos} />
         </div>
       )}
     </div>

@@ -44,7 +44,9 @@ function svg({ largura, altura, tom, semente, rotulo, numero }) {
     pontos.push(`${largura},${altura}`);
     return `<polygon points="${pontos.join(" ")}" fill="${claro}" opacity="${0.18 + camada * 0.16}"/>`;
   });
-  const tamanho = Math.round(largura * 0.28);
+  const tamanho = Math.round(largura * 0.2);
+  const cx = Math.round(largura / 2);
+  const cy = Math.round(altura * 0.46);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${largura}" height="${altura}" viewBox="0 0 ${largura} ${altura}" preserveAspectRatio="xMidYMid slice">
   <defs>
     <linearGradient id="fundo" x1="0" y1="0" x2="0.4" y2="1">
@@ -55,8 +57,8 @@ function svg({ largura, altura, tom, semente, rotulo, numero }) {
   </defs>
   <rect width="${largura}" height="${altura}" fill="url(#fundo)"/>
   ${cristas.join("\n  ")}
-  <text x="${Math.round(largura * 0.08)}" y="${Math.round(altura * 0.2)}" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="${tamanho}" fill="#f1efe8" fill-opacity="0.9">${numero}</text>
-  <text x="${Math.round(largura * 0.085)}" y="${Math.round(altura * 0.2 + largura * 0.07)}" font-family="Arial, sans-serif" font-size="${Math.round(largura * 0.034)}" letter-spacing="${Math.round(largura * 0.005)}" fill="#f1efe8" fill-opacity="0.75">${rotulo}</text>
+  <text x="${cx}" y="${cy}" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="${tamanho}" fill="#f1efe8" fill-opacity="0.9">${numero}</text>
+  <text x="${cx}" y="${cy + Math.round(largura * 0.07)}" text-anchor="middle" font-family="Arial, sans-serif" font-size="${Math.round(largura * 0.03)}" letter-spacing="${Math.round(largura * 0.004)}" fill="#f1efe8" fill-opacity="0.75">${rotulo}</text>
 </svg>
 `;
 }

@@ -10,6 +10,6 @@
   <polygon points="0,1500 0,817 133,866 267,967 400,768 533,768 667,830 800,928 933,768 1067,821 1200,965 1200,1500" fill="#a8a196" opacity="0.18"/>
   <polygon points="0,1500 0,1105 133,967 267,1117 400,935 533,1056 667,961 800,917 933,1115 1067,944 1200,927 1200,1500" fill="#a8a196" opacity="0.33999999999999997"/>
   <polygon points="0,1500 0,1172 133,1094 267,1204 400,1225 533,1199 667,1114 800,1090 933,1076 1067,1105 1200,1066 1200,1500" fill="#a8a196" opacity="0.5"/>
-  <text x="96" y="300" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="336" fill="#f1efe8" fill-opacity="0.9">05</text>
-  <text x="102" y="384" font-family="Arial, sans-serif" font-size="41" letter-spacing="6" fill="#f1efe8" fill-opacity="0.75">FOTOGRAFIA DEMONSTRATIVA</text>
+  <text x="600" y="690" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="240" fill="#f1efe8" fill-opacity="0.9">05</text>
+  <text x="600" y="774" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" letter-spacing="5" fill="#f1efe8" fill-opacity="0.75">FOTOGRAFIA DEMONSTRATIVA</text>
 </svg>

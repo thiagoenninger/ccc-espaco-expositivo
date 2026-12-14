@@ -64,4 +64,61 @@ describe("Details", () => {
       screen.queryByRole("heading", { name: "Sobre a exposição" }),
     ).toBeNull();
   });
+
+  it("mostra a galeria depois da sinopse, com a primeira foto selecionada", () => {
+    render(<Details exhibition={exposicaoDemo} onBack={() => {}} />);
+    const sinopse = screen.getByRole("heading", { name: "Sobre a exposição" });
+    const galeria = screen.getByRole("region", {
+      name: "Galeria de fotografias",
+    });
+    expect(
+      sinopse.compareDocumentPosition(galeria) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      screen.getByRole("heading", {
+        level: 3,
+        name: "Fotografia demonstrativa 01",
+      }),
+    ).toBeInTheDocument();
+  });
+
+  it("trocar a miniatura muda o texto da foto", () => {
+    render(<Details exhibition={exposicaoDemo} onBack={() => {}} />);
+    fireEvent.click(screen.getByRole("button", { name: /Fotografia 4 de 6/ }));
+    expect(
+      screen.getByRole("heading", {
+        level: 3,
+        name: "Fotografia demonstrativa 04",
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getByLabelText("Fotografia 4 de 6")).toBeInTheDocument();
+  });
+
+  it("sem fotos omite a galeria", () => {
+    render(
+      <Details
+        exhibition={{ ...exposicaoDemo, photos: [] }}
+        onBack={() => {}}
+      />,
+    );
+    expect(
+      screen.queryByRole("region", { name: "Galeria de fotografias" }),
+    ).toBeNull();
+  });
+
+  it("pré-carrega o herói e todas as fotos e miniaturas ao entrar", () => {
+    const criadas = [];
+    const Original = globalThis.Image;
+    globalThis.Image = class {
+      constructor() {
+        this.decode = () => Promise.resolve();
+        criadas.push(this);
+      }
+    };
+    render(<Details exhibition={exposicaoDemo} onBack={() => {}} />);
+    globalThis.Image = Original;
+    // herói + 6 fotos + 6 miniaturas
+    expect(criadas).toHaveLength(13);
+  });
 });

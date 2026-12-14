@@ -19,3 +19,7 @@
   padding-top: var(--space-150);
   animation: global(ee-rise) var(--dur-enter) var(--ease-out) 450ms both;
 }
+
+.gallery {
+  margin-top: var(--space-170);
+}
