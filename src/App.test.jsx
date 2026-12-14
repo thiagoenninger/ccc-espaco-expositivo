@@ -20,11 +20,11 @@ describe("App", () => {
       await screen.findByRole("button", { name: "Entrar na exposição" }),
     );
     expect(
-      screen.getByRole("heading", { name: "Sobre a exposição" }),
+      await screen.findByRole("heading", { name: "Sobre a exposição" }),
     ).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Início" }));
     expect(
-      screen.getByRole("button", { name: "Entrar na exposição" }),
+      await screen.findByRole("button", { name: "Entrar na exposição" }),
     ).toBeInTheDocument();
   });
 });

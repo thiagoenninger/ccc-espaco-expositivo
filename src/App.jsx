@@ -1,6 +1,7 @@
 import { lazy, Suspense } from "react";
 import { ExhibitionProvider } from "./data/ExhibitionProvider";
 import { useExhibition } from "./data/useExhibition";
+import { useKioskGuards } from "./hooks/useKioskGuards";
 import { ScreenController } from "./navigation/ScreenController";
 import { Stage } from "./stage/Stage";
 
@@ -26,6 +27,7 @@ function Palco() {
 }
 
 export default function App({ repository }) {
+  useKioskGuards();
   const dev = folhaDeDesenvolvimento();
   if (dev === "tokens" && FolhaTokens) {
     return (

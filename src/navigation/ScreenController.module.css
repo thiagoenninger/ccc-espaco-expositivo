@@ -1,0 +1,14 @@
+.tela {
+  width: var(--stage-width);
+  height: var(--stage-height);
+}
+
+.entrando {
+  animation: global(ee-fade) var(--dur-thumb) var(--ease-in-out) backwards;
+}
+
+.saindo {
+  opacity: 0;
+  transition: opacity var(--dur-text) var(--ease-in-out);
+  pointer-events: none;
+}
