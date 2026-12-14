@@ -1,0 +1,63 @@
+import { DisplayTitle } from "../../components/DisplayTitle/DisplayTitle";
+import { Eyebrow } from "../../components/Eyebrow/Eyebrow";
+import { HeroImage } from "../../components/HeroImage/HeroImage";
+import { KioskButton } from "../../components/KioskButton/KioskButton";
+import { MetaLine } from "../../components/MetaLine/MetaLine";
+import { ScreenHeader } from "../../components/ScreenHeader/ScreenHeader";
+import { Synopsis } from "../../components/Synopsis/Synopsis";
+import { mediaUrl } from "../../data/mediaUrl";
+import styles from "./Details.module.css";
+
+export function Details({ exhibition, onBack }) {
+  const {
+    institution,
+    room,
+    status,
+    title,
+    titleLinesHero,
+    curator,
+    periodShort,
+    heroImage,
+    synopsisLead,
+    synopsisBody,
+  } = exhibition;
+  const temSinopse = Boolean(synopsisLead) || synopsisBody.length > 0;
+
+  return (
+    <div className={styles.details}>
+      <HeroImage
+        src={mediaUrl(heroImage?.src)}
+        alt={heroImage?.alt ?? title}
+        height={1180}
+        scrim="hero"
+        animateIn
+        header={
+          <ScreenHeader
+            left={
+              <KioskButton direction="back" onClick={onBack}>
+                Início
+              </KioskButton>
+            }
+            right={institution}
+          />
+        }
+      >
+        <div className={styles.heroText}>
+          <Eyebrow tone="accent">
+            {[status, room].filter(Boolean).join(" · ")}
+          </Eyebrow>
+          <DisplayTitle size="l" lines={titleLinesHero}>
+            {title}
+          </DisplayTitle>
+          <MetaLine items={[curator && `Curadoria ${curator}`, periodShort]} />
+        </div>
+      </HeroImage>
+
+      {temSinopse && (
+        <div className={styles.synopsis}>
+          <Synopsis lead={synopsisLead} body={synopsisBody} />
+        </div>
+      )}
+    </div>
+  );
+}

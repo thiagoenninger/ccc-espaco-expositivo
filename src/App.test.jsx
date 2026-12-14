@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import App from "./App";
 import { repositorioDemo } from "./test/fixtures";
@@ -12,5 +12,19 @@ describe("App", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
       "Cubatão, entre a serra e o mar",
     );
+  });
+
+  it("navega da Home para Detalhes e volta", async () => {
+    render(<App repository={repositorioDemo()} />);
+    fireEvent.click(
+      await screen.findByRole("button", { name: "Entrar na exposição" }),
+    );
+    expect(
+      screen.getByRole("heading", { name: "Sobre a exposição" }),
+    ).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Início" }));
+    expect(
+      screen.getByRole("button", { name: "Entrar na exposição" }),
+    ).toBeInTheDocument();
   });
 });

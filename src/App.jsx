@@ -1,7 +1,7 @@
 import { lazy, Suspense } from "react";
 import { ExhibitionProvider } from "./data/ExhibitionProvider";
 import { useExhibition } from "./data/useExhibition";
-import { Home } from "./screens/Home/Home";
+import { ScreenController } from "./navigation/ScreenController";
 import { Stage } from "./stage/Stage";
 
 const FolhaTokens = import.meta.env.DEV
@@ -20,9 +20,7 @@ function Palco() {
   const { status, exhibition } = useExhibition();
   return (
     <Stage>
-      {status !== "loading" && (
-        <Home exhibition={exhibition} onEnter={() => {}} />
-      )}
+      {status !== "loading" && <ScreenController exhibition={exhibition} />}
     </Stage>
   );
 }

@@ -1,0 +1,21 @@
+.details {
+  width: var(--stage-width);
+  height: var(--stage-height);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  background: var(--surface-base);
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-28);
+  animation: global(ee-rise) var(--dur-enter) var(--ease-out) 250ms both;
+}
+
+.synopsis {
+  padding-top: var(--space-150);
+  animation: global(ee-rise) var(--dur-enter) var(--ease-out) 450ms both;
+}
