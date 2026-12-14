@@ -119,6 +119,29 @@ describe("Details", () => {
     render(<Details exhibition={exposicaoDemo} onBack={() => {}} />);
     globalThis.Image = Original;
     // herói + 6 fotos + 6 miniaturas
-    expect(criadas).toHaveLength(13);
+    expect(criadas).toHaveLength(13); // logos de demonstração não têm arquivo
+  });
+
+  it("mostra o rodapé de patrocinadores por último", () => {
+    render(<Details exhibition={exposicaoDemo} onBack={() => {}} />);
+    const galeria = screen.getByRole("region", {
+      name: "Galeria de fotografias",
+    });
+    const rodape = screen.getByRole("contentinfo");
+    expect(
+      galeria.compareDocumentPosition(rodape) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(screen.getByText("Patrocínio")).toBeInTheDocument();
+  });
+
+  it("sem patrocinadores omite o rodapé", () => {
+    render(
+      <Details
+        exhibition={{ ...exposicaoDemo, sponsors: [] }}
+        onBack={() => {}}
+      />,
+    );
+    expect(screen.queryByRole("contentinfo")).toBeNull();
   });
 });

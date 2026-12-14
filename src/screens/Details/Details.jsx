@@ -6,6 +6,7 @@ import { HeroImage } from "../../components/HeroImage/HeroImage";
 import { KioskButton } from "../../components/KioskButton/KioskButton";
 import { MetaLine } from "../../components/MetaLine/MetaLine";
 import { ScreenHeader } from "../../components/ScreenHeader/ScreenHeader";
+import { SponsorFooter } from "../../components/SponsorFooter/SponsorFooter";
 import { Synopsis } from "../../components/Synopsis/Synopsis";
 import { mediaUrl } from "../../data/mediaUrl";
 import { useImagePreload } from "../../hooks/useImagePreload";
@@ -24,6 +25,7 @@ export function Details({ exhibition, onBack }) {
     synopsisLead,
     synopsisBody,
     photos,
+    sponsors,
   } = exhibition;
   const temSinopse = Boolean(synopsisLead) || synopsisBody.length > 0;
 
@@ -36,9 +38,18 @@ export function Details({ exhibition, onBack }) {
       })),
     [photos],
   );
+  const grupos = useMemo(
+    () =>
+      sponsors.map((g) => ({
+        ...g,
+        logos: g.logos.map((l) => ({ ...l, src: mediaUrl(l.src) })),
+      })),
+    [sponsors],
+  );
   useImagePreload([
     mediaUrl(heroImage?.src),
     ...fotos.flatMap((p) => [p.src, p.thumb]),
+    ...grupos.flatMap((g) => g.logos.map((l) => l.src)),
   ]);
 
   return (
@@ -80,6 +91,12 @@ export function Details({ exhibition, onBack }) {
       {fotos.length > 0 && (
         <div className={styles.gallery}>
           <Gallery photos={fotos} />
+        </div>
+      )}
+
+      {grupos.length > 0 && (
+        <div className={styles.footer}>
+          <SponsorFooter groups={grupos} />
         </div>
       )}
     </div>

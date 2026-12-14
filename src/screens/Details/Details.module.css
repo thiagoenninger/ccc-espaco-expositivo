@@ -23,3 +23,8 @@
 .gallery {
   margin-top: var(--space-170);
 }
+
+.footer {
+  margin-top: var(--space-150);
+  margin-bottom: var(--space-72);
+}
