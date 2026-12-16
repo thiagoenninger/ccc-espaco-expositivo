@@ -3,7 +3,7 @@ import {
   DEFAULT_INSTITUTION,
   DEFAULT_SPACE,
   DEFAULT_STATUS,
-} from "./defaults";
+} from "./defaults.js";
 
 const ehObjeto = (v) =>
   typeof v === "object" && v !== null && !Array.isArray(v);
@@ -12,7 +12,6 @@ const texto = (v, padrao = "") =>
 const lista = (v) =>
   Array.isArray(v) ? v.map((x) => texto(x)).filter(Boolean) : [];
 
-/** Aceita "arquivo.jpg" ou { src, alt }. */
 function midia(v, altPadrao) {
   if (typeof v === "string")
     return texto(v) ? { src: v.trim(), alt: altPadrao } : null;
@@ -31,14 +30,6 @@ function paragrafos(v) {
       .filter(Boolean);
   return [];
 }
-
-/**
- * Converte qualquer entrada (JSON do arquivo, futuro documento do Firestore) em `Exhibition`.
- * NUNCA lança: dados ruins viram padrões seguros e um aviso legível em `warnings`.
- *
- * @param {unknown} bruto
- * @returns {{ exhibition: import('./types').Exhibition, warnings: string[] }}
- */
 export function normalizeExhibition(bruto) {
   const avisos = [];
   const aviso = (msg) => avisos.push(msg);

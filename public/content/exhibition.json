@@ -14,11 +14,11 @@
   "periodShort": "14.03 — 28.06.2026",
   "curator": "Equipe de demonstração",
   "homeImage": {
-    "src": "media/home.svg",
+    "src": "media/capa-home.webp",
     "alt": "Imagem demonstrativa da exposição"
   },
   "heroImage": {
-    "src": "media/heroi.svg",
+    "src": "media/capa-detalhe.webp",
     "alt": "Imagem demonstrativa de abertura da exposição"
   },
   "synopsisLead": "Conteúdo demonstrativo: uma frase de abertura de cerca de vinte e cinco palavras apresenta a exposição ao visitante, em tom claro e sereno.",
@@ -28,8 +28,7 @@
   ],
   "photos": [
     {
-      "src": "media/foto-01.svg",
-      "thumb": "media/foto-01-mini.svg",
+      "src": "media/img-01.webp",
       "alt": "Fotografia demonstrativa 01",
       "title": "Fotografia demonstrativa 01",
       "year": "1950",
@@ -37,8 +36,7 @@
       "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
     },
     {
-      "src": "media/foto-02.svg",
-      "thumb": "media/foto-02-mini.svg",
+      "src": "media/img-02.webp",
       "alt": "Fotografia demonstrativa 02",
       "title": "Fotografia demonstrativa 02",
       "year": "1962",
@@ -46,8 +44,7 @@
       "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
     },
     {
-      "src": "media/foto-03.svg",
-      "thumb": "media/foto-03-mini.svg",
+      "src": "media/img-03.webp",
       "alt": "Fotografia demonstrativa 03",
       "title": "Fotografia demonstrativa 03",
       "year": "1975",
@@ -55,8 +52,7 @@
       "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
     },
     {
-      "src": "media/foto-04.svg",
-      "thumb": "media/foto-04-mini.svg",
+      "src": "media/img-04.webp",
       "alt": "Fotografia demonstrativa 04",
       "title": "Fotografia demonstrativa 04",
       "year": "1988",
@@ -64,8 +60,7 @@
       "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
     },
     {
-      "src": "media/foto-05.svg",
-      "thumb": "media/foto-05-mini.svg",
+      "src": "media/img-05.webp",
       "alt": "Fotografia demonstrativa 05",
       "title": "Fotografia demonstrativa 05",
       "year": "2001",
@@ -73,8 +68,7 @@
       "credit": "Foto: Autoria demonstrativa · Acervo demonstrativo"
     },
     {
-      "src": "media/foto-06.svg",
-      "thumb": "media/foto-06-mini.svg",
+      "src": "media/img-06.webp",
       "alt": "Fotografia demonstrativa 06",
       "title": "Fotografia demonstrativa 06",
       "year": "2020",
